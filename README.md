@@ -23,6 +23,6 @@
 <img src="assets/also.png" alt="Also: OakNet, a hub for the opportunities nobody posts anywhere. Sri Jagannatha Service Foundation, a youth-led foundation I co-founded." width="100%">
 <p>&nbsp;&nbsp;<a href="https://oak-net.vercel.app">OakNet ↗</a>&nbsp;&nbsp;&nbsp;<a href="https://srijagannathafoundation.org">The foundation ↗</a></p>
 
-<img src="assets/stack.png" alt="What I use: mostly TypeScript. JavaScript, React, Next.js, React Native, Expo, Node.js, Supabase, Tailwind, Vite, Vercel, Cloudflare Workers, Playwright." width="100%">
+<img src="assets/stack.png" alt="What I use: mostly TypeScript. TypeScript, JavaScript, React, Next.js, Expo, Node.js, Supabase, Tailwind, Vite, Vercel, Cloudflare, Git, HTML, CSS." width="100%">
 
 <p>&nbsp;&nbsp;<a href="https://test-10-nu.vercel.app">Portfolio ↗</a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/srijai-kodali-673032344/">LinkedIn ↗</a></p>
